@@ -1,0 +1,21 @@
+Air pollution is a critical environmental concern that directly affects human health and quality of life. This project focuses on the development of a Machine Learning (ML) based Air Quality Prediction System using the Air Quality UCI dataset. The primary objective is to build a complete ML pipeline—from data collection and preprocessing to model development, evaluation, and interpretation—and deploy it through an interactive Streamlit web application.
+
+The dataset includes hourly measurements of key pollutants such as Carbon Monoxide (CO), Nitrogen Dioxide (NO₂), and Benzene (C₆H₆), along with meteorological features like temperature, relative humidity, and absolute humidity, and sensor readings. After preprocessing the data (handling missing values, feature engineering, and normalization), two core ML tasks were explored:
+
+Regression (Prediction): Predicting pollutant concentrations (CO, NO₂, C₆H₆) using models such as Linear Regression, Random Forest Regressor, and Gradient Boosting.
+
+Classification (Air Quality Index): Categorizing air quality into health-based categories (Good, Moderate, Unhealthy) based on pollutant thresholds using Logistic Regression, Decision Trees, and Support Vector Machines (SVM).
+
+The models were evaluated using metrics such as R² score, RMSE (for regression) and accuracy, precision, recall, and F1-score (for classification). Additionally, feature importance analysis was performed to identify the most influential environmental and sensor variables contributing to air quality variations.
+
+Finally, the system was deployed through a Streamlit interface, enabling users to:
+
+Upload air quality data or select real-time samples.
+
+Visualize pollutant trends and correlations.
+
+Predict pollutant concentrations.
+
+Classify air quality levels in real time.
+
+This interactive deployment bridges the gap between data science and usability, making air quality monitoring more accessible, interpretable, and actionable for environmental researchers, policymakers, and the general public
